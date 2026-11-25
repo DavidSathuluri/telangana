@@ -1,0 +1,2 @@
+monitor_name,openaq_location_id,monitor_latitude,monitor_longitude,crea_grid_x,crea_grid_y,monitor_to_grid_center_km,n_years,airnow_mean_pm25,crea_point_mean_pm25,mean_bias_airnow_minus_crea,mae,rmse,pearson_r,pearson_p,spearman_rho,spearman_p,overall_percent_difference
+Hyderabad,8557,17.38405,78.45636,3836163.0,3276392.0,5.092619760997918,6,37.55495017497801,43.184967,-5.630018137603368,6.697917307725102,7.320185030615352,0.6460818250186802,0.16572155729427535,0.7714285714285715,0.07239650145772594,-13.03698312584195

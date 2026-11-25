@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite the associated manuscript and this software repository."
+title: "Caste Structures Heat Vulnerability Across Telangana, India"
+type: software
+authors:
+  - family-names: "Sathuluri"
+    given-names: "David"
+repository-code: "https://github.com/REPLACE-WITH-YOUR-USERNAME/telangana-caste-heat-vulnerability"
+license: MIT
+version: 1.0.0
+date-released: 2026-11-25
+keywords:
+  - heat vulnerability
+  - caste
+  - Telangana
+  - climate vulnerability
+  - environmental justice
+  - spatial analysis

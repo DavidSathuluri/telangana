@@ -1,0 +1,15 @@
+check,metric,value
+Primary HVI reproduction,max_absolute_difference,0.00047914990295083726
+Primary HVI reproduction,spearman_rank_correlation,1.0
+Models A-D,minimum_pairwise_spearman,0.8960561497326204
+Models A-D,maximum_pairwise_spearman,0.9906417112299466
+Leave-one-indicator-out primary HVI,minimum_spearman_rho,0.9004010695187166
+Leave-one-indicator-out primary HVI,minimum_top10_overlap,8.0
+Alternative normalization,spearman_rank_correlation,0.9876336898395723
+Leave-one-district-out SC+ST association,minimum_rho,0.35707084743496326
+Leave-one-district-out SC+ST association,maximum_rho,0.4738337477512218
+Leave-one-district-out SC+ST association,number_positive,33.0
+Compositional sensitivity log[(SC+ST)/OC],spearman_rho,0.39271390374331555
+Compositional sensitivity log[(SC+ST)/OC],p_value,0.023779632539765557
+Compositional sensitivity log[(SC+ST)/(BC+OC)],spearman_rho,0.41443850267379684
+Compositional sensitivity log[(SC+ST)/(BC+OC)],p_value,0.016488481466102742

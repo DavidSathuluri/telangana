@@ -1,0 +1,793 @@
+district,mechanism,group,gap_vs_oc,protective_indicator
+Adilabad,agricultural_labour,SC,31.400000000000002,False
+Bhadradri Kothagudem,agricultural_labour,SC,27.900000000000002,False
+GHMC,agricultural_labour,SC,2.0,False
+Hanumakonda,agricultural_labour,SC,34.900000000000006,False
+Jagitial,agricultural_labour,SC,24.1,False
+Jangaon,agricultural_labour,SC,37.4,False
+Jayashankar Bhupalpally,agricultural_labour,SC,43.8,False
+Jogulamba Gadwal,agricultural_labour,SC,43.10000000000001,False
+Kamareddy,agricultural_labour,SC,39.3,False
+Karimnagar,agricultural_labour,SC,32.900000000000006,False
+Khammam,agricultural_labour,SC,41.800000000000004,False
+Kumarambheem Asifabad,agricultural_labour,SC,22.200000000000003,False
+Mahabubabad,agricultural_labour,SC,36.5,False
+Mahabubnagar,agricultural_labour,SC,29.5,False
+Mancherial,agricultural_labour,SC,32.699999999999996,False
+Medak,agricultural_labour,SC,30.900000000000002,False
+Medchal Malkajgiri,agricultural_labour,SC,7.700000000000001,False
+Mulugu,agricultural_labour,SC,37.099999999999994,False
+Nagarkurnool,agricultural_labour,SC,36.2,False
+Nalgonda,agricultural_labour,SC,39.0,False
+Narayanpet,agricultural_labour,SC,28.2,False
+Nirmal,agricultural_labour,SC,24.7,False
+Nizamabad,agricultural_labour,SC,20.199999999999996,False
+Peddapalli,agricultural_labour,SC,26.700000000000003,False
+Rajanna Sircilla,agricultural_labour,SC,25.799999999999997,False
+Rangareddy,agricultural_labour,SC,29.1,False
+Sangareddy,agricultural_labour,SC,42.6,False
+Siddipet,agricultural_labour,SC,31.000000000000004,False
+Suryapet,agricultural_labour,SC,37.599999999999994,False
+Vikarabad,agricultural_labour,SC,32.699999999999996,False
+Wanaparthy,agricultural_labour,SC,32.900000000000006,False
+Warangal,agricultural_labour,SC,34.099999999999994,False
+Yadadri Bhongir,agricultural_labour,SC,29.4,False
+Adilabad,agricultural_labour,ST,23.400000000000002,False
+Bhadradri Kothagudem,agricultural_labour,ST,30.8,False
+GHMC,agricultural_labour,ST,2.5999999999999996,False
+Hanumakonda,agricultural_labour,ST,14.899999999999999,False
+Jagitial,agricultural_labour,ST,33.9,False
+Jangaon,agricultural_labour,ST,12.1,False
+Jayashankar Bhupalpally,agricultural_labour,ST,36.099999999999994,False
+Jogulamba Gadwal,agricultural_labour,ST,29.3,False
+Kamareddy,agricultural_labour,ST,22.699999999999996,False
+Karimnagar,agricultural_labour,ST,13.2,False
+Khammam,agricultural_labour,ST,34.0,False
+Kumarambheem Asifabad,agricultural_labour,ST,14.700000000000003,False
+Mahabubabad,agricultural_labour,ST,22.0,False
+Mahabubnagar,agricultural_labour,ST,12.299999999999999,False
+Mancherial,agricultural_labour,ST,53.300000000000004,False
+Medak,agricultural_labour,ST,21.2,False
+Medchal Malkajgiri,agricultural_labour,ST,4.300000000000001,False
+Mulugu,agricultural_labour,ST,22.099999999999994,False
+Nagarkurnool,agricultural_labour,ST,23.499999999999996,False
+Nalgonda,agricultural_labour,ST,27.199999999999996,False
+Narayanpet,agricultural_labour,ST,12.8,False
+Nirmal,agricultural_labour,ST,24.900000000000002,False
+Nizamabad,agricultural_labour,ST,24.199999999999996,False
+Peddapalli,agricultural_labour,ST,28.800000000000004,False
+Rajanna Sircilla,agricultural_labour,ST,12.0,False
+Rangareddy,agricultural_labour,ST,21.5,False
+Sangareddy,agricultural_labour,ST,35.7,False
+Siddipet,agricultural_labour,ST,23.000000000000004,False
+Suryapet,agricultural_labour,ST,31.3,False
+Vikarabad,agricultural_labour,ST,16.5,False
+Wanaparthy,agricultural_labour,ST,15.599999999999998,False
+Warangal,agricultural_labour,ST,23.3,False
+Yadadri Bhongir,agricultural_labour,ST,23.4,False
+Adilabad,agricultural_labour,BC,18.099999999999998,False
+Bhadradri Kothagudem,agricultural_labour,BC,15.7,False
+GHMC,agricultural_labour,BC,2.0999999999999996,False
+Hanumakonda,agricultural_labour,BC,19.3,False
+Jagitial,agricultural_labour,BC,7.5,False
+Jangaon,agricultural_labour,BC,18.299999999999997,False
+Jayashankar Bhupalpally,agricultural_labour,BC,23.400000000000002,False
+Jogulamba Gadwal,agricultural_labour,BC,23.2,False
+Kamareddy,agricultural_labour,BC,16.799999999999997,False
+Karimnagar,agricultural_labour,BC,16.7,False
+Khammam,agricultural_labour,BC,27.9,False
+Kumarambheem Asifabad,agricultural_labour,BC,14.5,False
+Mahabubabad,agricultural_labour,BC,22.9,False
+Mahabubnagar,agricultural_labour,BC,16.700000000000003,False
+Mancherial,agricultural_labour,BC,20.5,False
+Medak,agricultural_labour,BC,15.3,False
+Medchal Malkajgiri,agricultural_labour,BC,3.9,False
+Mulugu,agricultural_labour,BC,20.5,False
+Nagarkurnool,agricultural_labour,BC,22.099999999999998,False
+Nalgonda,agricultural_labour,BC,21.5,False
+Narayanpet,agricultural_labour,BC,18.099999999999998,False
+Nirmal,agricultural_labour,BC,6.900000000000002,False
+Nizamabad,agricultural_labour,BC,5.9,False
+Peddapalli,agricultural_labour,BC,22.0,False
+Rajanna Sircilla,agricultural_labour,BC,4.300000000000001,False
+Rangareddy,agricultural_labour,BC,14.7,False
+Sangareddy,agricultural_labour,BC,23.9,False
+Siddipet,agricultural_labour,BC,12.0,False
+Suryapet,agricultural_labour,BC,23.8,False
+Vikarabad,agricultural_labour,BC,18.299999999999997,False
+Wanaparthy,agricultural_labour,BC,23.8,False
+Warangal,agricultural_labour,BC,15.599999999999998,False
+Yadadri Bhongir,agricultural_labour,BC,14.4,False
+Adilabad,shell_asbestos,SC,21.60000000000001,False
+Bhadradri Kothagudem,shell_asbestos,SC,12.899999999999999,False
+GHMC,shell_asbestos,SC,9.200000000000001,False
+Hanumakonda,shell_asbestos,SC,18.999999999999996,False
+Jagitial,shell_asbestos,SC,21.0,False
+Jangaon,shell_asbestos,SC,9.500000000000004,False
+Jayashankar Bhupalpally,shell_asbestos,SC,11.499999999999993,False
+Jogulamba Gadwal,shell_asbestos,SC,9.4,False
+Kamareddy,shell_asbestos,SC,18.0,False
+Karimnagar,shell_asbestos,SC,16.999999999999996,False
+Khammam,shell_asbestos,SC,12.3,False
+Kumarambheem Asifabad,shell_asbestos,SC,18.999999999999993,False
+Mahabubabad,shell_asbestos,SC,15.8,False
+Mahabubnagar,shell_asbestos,SC,23.5,False
+Mancherial,shell_asbestos,SC,25.5,False
+Medak,shell_asbestos,SC,15.199999999999996,False
+Medchal Malkajgiri,shell_asbestos,SC,21.0,False
+Mulugu,shell_asbestos,SC,7.5,False
+Nagarkurnool,shell_asbestos,SC,7.900000000000002,False
+Nalgonda,shell_asbestos,SC,9.8,False
+Narayanpet,shell_asbestos,SC,14.5,False
+Nirmal,shell_asbestos,SC,20.800000000000004,False
+Nizamabad,shell_asbestos,SC,14.399999999999999,False
+Peddapalli,shell_asbestos,SC,18.299999999999997,False
+Rajanna Sircilla,shell_asbestos,SC,7.399999999999999,False
+Rangareddy,shell_asbestos,SC,24.299999999999997,False
+Sangareddy,shell_asbestos,SC,36.2,False
+Siddipet,shell_asbestos,SC,6.799999999999997,False
+Suryapet,shell_asbestos,SC,12.400000000000002,False
+Vikarabad,shell_asbestos,SC,14.300000000000004,False
+Wanaparthy,shell_asbestos,SC,11.6,False
+Warangal,shell_asbestos,SC,16.5,False
+Yadadri Bhongir,shell_asbestos,SC,10.800000000000004,False
+Adilabad,shell_asbestos,ST,30.10000000000001,False
+Bhadradri Kothagudem,shell_asbestos,ST,7.0,False
+GHMC,shell_asbestos,ST,10.000000000000002,False
+Hanumakonda,shell_asbestos,ST,11.099999999999998,False
+Jagitial,shell_asbestos,ST,21.4,False
+Jangaon,shell_asbestos,ST,8.599999999999998,False
+Jayashankar Bhupalpally,shell_asbestos,ST,11.600000000000001,False
+Jogulamba Gadwal,shell_asbestos,ST,16.799999999999997,False
+Kamareddy,shell_asbestos,ST,10.899999999999999,False
+Karimnagar,shell_asbestos,ST,12.2,False
+Khammam,shell_asbestos,ST,17.7,False
+Kumarambheem Asifabad,shell_asbestos,ST,26.4,False
+Mahabubabad,shell_asbestos,ST,7.800000000000001,False
+Mahabubnagar,shell_asbestos,ST,22.0,False
+Mancherial,shell_asbestos,ST,25.900000000000006,False
+Medak,shell_asbestos,ST,7.199999999999996,False
+Medchal Malkajgiri,shell_asbestos,ST,16.299999999999997,False
+Mulugu,shell_asbestos,ST,4.5,False
+Nagarkurnool,shell_asbestos,ST,8.900000000000002,False
+Nalgonda,shell_asbestos,ST,-1.6999999999999993,False
+Narayanpet,shell_asbestos,ST,14.399999999999999,False
+Nirmal,shell_asbestos,ST,22.800000000000004,False
+Nizamabad,shell_asbestos,ST,14.5,False
+Peddapalli,shell_asbestos,ST,13.299999999999997,False
+Rajanna Sircilla,shell_asbestos,ST,7.299999999999997,False
+Rangareddy,shell_asbestos,ST,20.0,False
+Sangareddy,shell_asbestos,ST,39.0,False
+Siddipet,shell_asbestos,ST,3.799999999999997,False
+Suryapet,shell_asbestos,ST,6.699999999999999,False
+Vikarabad,shell_asbestos,ST,14.800000000000004,False
+Wanaparthy,shell_asbestos,ST,16.1,False
+Warangal,shell_asbestos,ST,11.200000000000003,False
+Yadadri Bhongir,shell_asbestos,ST,0.20000000000000284,False
+Adilabad,shell_asbestos,BC,12.100000000000001,False
+Bhadradri Kothagudem,shell_asbestos,BC,10.299999999999997,False
+GHMC,shell_asbestos,BC,6.4,False
+Hanumakonda,shell_asbestos,BC,13.499999999999996,False
+Jagitial,shell_asbestos,BC,9.399999999999999,False
+Jangaon,shell_asbestos,BC,7.900000000000002,False
+Jayashankar Bhupalpally,shell_asbestos,BC,9.5,False
+Jogulamba Gadwal,shell_asbestos,BC,9.200000000000001,False
+Kamareddy,shell_asbestos,BC,11.299999999999997,False
+Karimnagar,shell_asbestos,BC,9.3,False
+Khammam,shell_asbestos,BC,10.600000000000001,False
+Kumarambheem Asifabad,shell_asbestos,BC,17.4,False
+Mahabubabad,shell_asbestos,BC,10.7,False
+Mahabubnagar,shell_asbestos,BC,14.6,False
+Mancherial,shell_asbestos,BC,16.0,False
+Medak,shell_asbestos,BC,13.099999999999994,False
+Medchal Malkajgiri,shell_asbestos,BC,12.9,False
+Mulugu,shell_asbestos,BC,5.400000000000006,False
+Nagarkurnool,shell_asbestos,BC,6.800000000000001,False
+Nalgonda,shell_asbestos,BC,11.099999999999998,False
+Narayanpet,shell_asbestos,BC,10.0,False
+Nirmal,shell_asbestos,BC,9.800000000000004,False
+Nizamabad,shell_asbestos,BC,11.299999999999997,False
+Peddapalli,shell_asbestos,BC,13.399999999999999,False
+Rajanna Sircilla,shell_asbestos,BC,0.8999999999999986,False
+Rangareddy,shell_asbestos,BC,16.5,False
+Sangareddy,shell_asbestos,BC,27.700000000000003,False
+Siddipet,shell_asbestos,BC,4.899999999999999,False
+Suryapet,shell_asbestos,BC,13.000000000000004,False
+Vikarabad,shell_asbestos,BC,10.800000000000004,False
+Wanaparthy,shell_asbestos,BC,10.299999999999999,False
+Warangal,shell_asbestos,BC,10.899999999999999,False
+Yadadri Bhongir,shell_asbestos,BC,7.800000000000004,False
+Adilabad,money_lender,SC,1.9,False
+Bhadradri Kothagudem,money_lender,SC,1.5,False
+GHMC,money_lender,SC,13.299999999999999,False
+Hanumakonda,money_lender,SC,7.9,False
+Jagitial,money_lender,SC,5.8999999999999995,False
+Jangaon,money_lender,SC,3.4000000000000004,False
+Jayashankar Bhupalpally,money_lender,SC,12.8,False
+Jogulamba Gadwal,money_lender,SC,19.299999999999997,False
+Kamareddy,money_lender,SC,6.000000000000001,False
+Karimnagar,money_lender,SC,5.300000000000001,False
+Khammam,money_lender,SC,4.699999999999999,False
+Kumarambheem Asifabad,money_lender,SC,2.8,False
+Mahabubabad,money_lender,SC,7.499999999999999,False
+Mahabubnagar,money_lender,SC,9.6,False
+Mancherial,money_lender,SC,3.8,False
+Medak,money_lender,SC,6.3,False
+Medchal Malkajgiri,money_lender,SC,11.399999999999999,False
+Mulugu,money_lender,SC,10.2,False
+Nagarkurnool,money_lender,SC,8.4,False
+Nalgonda,money_lender,SC,6.1000000000000005,False
+Narayanpet,money_lender,SC,11.3,False
+Nirmal,money_lender,SC,1.9,False
+Nizamabad,money_lender,SC,3.9000000000000004,False
+Peddapalli,money_lender,SC,6.6,False
+Rajanna Sircilla,money_lender,SC,7.199999999999999,False
+Rangareddy,money_lender,SC,4.499999999999999,False
+Sangareddy,money_lender,SC,6.7,False
+Siddipet,money_lender,SC,5.1,False
+Suryapet,money_lender,SC,10.9,False
+Vikarabad,money_lender,SC,7.800000000000001,False
+Wanaparthy,money_lender,SC,9.5,False
+Warangal,money_lender,SC,6.9,False
+Yadadri Bhongir,money_lender,SC,6.2,False
+Adilabad,money_lender,ST,0.8999999999999999,False
+Bhadradri Kothagudem,money_lender,ST,-0.09999999999999964,False
+GHMC,money_lender,ST,11.799999999999999,False
+Hanumakonda,money_lender,ST,11.4,False
+Jagitial,money_lender,ST,15.7,False
+Jangaon,money_lender,ST,7.9,False
+Jayashankar Bhupalpally,money_lender,ST,11.5,False
+Jogulamba Gadwal,money_lender,ST,22.0,False
+Kamareddy,money_lender,ST,10.7,False
+Karimnagar,money_lender,ST,7.4,False
+Khammam,money_lender,ST,5.4,False
+Kumarambheem Asifabad,money_lender,ST,0.2999999999999998,False
+Mahabubabad,money_lender,ST,6.7,False
+Mahabubnagar,money_lender,ST,10.6,False
+Mancherial,money_lender,ST,1.7999999999999998,False
+Medak,money_lender,ST,16.2,False
+Medchal Malkajgiri,money_lender,ST,9.0,False
+Mulugu,money_lender,ST,1.9000000000000004,False
+Nagarkurnool,money_lender,ST,9.0,False
+Nalgonda,money_lender,ST,5.7,False
+Narayanpet,money_lender,ST,11.8,False
+Nirmal,money_lender,ST,4.1,False
+Nizamabad,money_lender,ST,8.0,False
+Peddapalli,money_lender,ST,2.0,False
+Rajanna Sircilla,money_lender,ST,4.699999999999999,False
+Rangareddy,money_lender,ST,4.6000000000000005,False
+Sangareddy,money_lender,ST,12.400000000000002,False
+Siddipet,money_lender,ST,9.2,False
+Suryapet,money_lender,ST,12.9,False
+Vikarabad,money_lender,ST,16.0,False
+Wanaparthy,money_lender,ST,16.5,False
+Warangal,money_lender,ST,2.6999999999999993,False
+Yadadri Bhongir,money_lender,ST,7.1000000000000005,False
+Adilabad,money_lender,BC,1.6,False
+Bhadradri Kothagudem,money_lender,BC,1.7999999999999998,False
+GHMC,money_lender,BC,8.700000000000001,False
+Hanumakonda,money_lender,BC,5.799999999999999,False
+Jagitial,money_lender,BC,6.6000000000000005,False
+Jangaon,money_lender,BC,3.3000000000000007,False
+Jayashankar Bhupalpally,money_lender,BC,6.3999999999999995,False
+Jogulamba Gadwal,money_lender,BC,14.999999999999998,False
+Kamareddy,money_lender,BC,3.5,False
+Karimnagar,money_lender,BC,3.9000000000000004,False
+Khammam,money_lender,BC,5.6,False
+Kumarambheem Asifabad,money_lender,BC,2.7,False
+Mahabubabad,money_lender,BC,5.8,False
+Mahabubnagar,money_lender,BC,6.1,False
+Mancherial,money_lender,BC,2.9000000000000004,False
+Medak,money_lender,BC,5.2,False
+Medchal Malkajgiri,money_lender,BC,7.3,False
+Mulugu,money_lender,BC,3.8000000000000007,False
+Nagarkurnool,money_lender,BC,6.0,False
+Nalgonda,money_lender,BC,3.3999999999999995,False
+Narayanpet,money_lender,BC,7.300000000000001,False
+Nirmal,money_lender,BC,2.1,False
+Nizamabad,money_lender,BC,3.8000000000000007,False
+Peddapalli,money_lender,BC,4.5,False
+Rajanna Sircilla,money_lender,BC,6.699999999999999,False
+Rangareddy,money_lender,BC,3.5,False
+Sangareddy,money_lender,BC,4.2,False
+Siddipet,money_lender,BC,5.1,False
+Suryapet,money_lender,BC,6.0,False
+Vikarabad,money_lender,BC,5.4,False
+Wanaparthy,money_lender,BC,6.300000000000001,False
+Warangal,money_lender,BC,3.799999999999999,False
+Yadadri Bhongir,money_lender,BC,3.7,False
+Adilabad,electricity,SC,7.3999999999999915,True
+Bhadradri Kothagudem,electricity,SC,3.0999999999999943,True
+GHMC,electricity,SC,-0.9000000000000057,True
+Hanumakonda,electricity,SC,6.5,True
+Jagitial,electricity,SC,2.799999999999997,True
+Jangaon,electricity,SC,6.299999999999997,True
+Jayashankar Bhupalpally,electricity,SC,5.799999999999997,True
+Jogulamba Gadwal,electricity,SC,4.699999999999989,True
+Kamareddy,electricity,SC,7.800000000000011,True
+Karimnagar,electricity,SC,4.599999999999994,True
+Khammam,electricity,SC,6.099999999999994,True
+Kumarambheem Asifabad,electricity,SC,10.5,True
+Mahabubabad,electricity,SC,7.299999999999997,True
+Mahabubnagar,electricity,SC,4.5,True
+Mancherial,electricity,SC,6.3999999999999915,True
+Medak,electricity,SC,5.200000000000003,True
+Medchal Malkajgiri,electricity,SC,0.6999999999999886,True
+Mulugu,electricity,SC,8.5,True
+Nagarkurnool,electricity,SC,7.700000000000003,True
+Nalgonda,electricity,SC,4.900000000000006,True
+Narayanpet,electricity,SC,6.700000000000003,True
+Nirmal,electricity,SC,5.400000000000006,True
+Nizamabad,electricity,SC,1.5999999999999943,True
+Peddapalli,electricity,SC,6.1000000000000085,True
+Rajanna Sircilla,electricity,SC,2.0,True
+Rangareddy,electricity,SC,0.29999999999999716,True
+Sangareddy,electricity,SC,5.299999999999997,True
+Siddipet,electricity,SC,3.0,True
+Suryapet,electricity,SC,9.399999999999991,True
+Vikarabad,electricity,SC,5.0,True
+Wanaparthy,electricity,SC,3.9000000000000057,True
+Warangal,electricity,SC,5.699999999999989,True
+Yadadri Bhongir,electricity,SC,3.8999999999999915,True
+Adilabad,electricity,ST,13.199999999999989,True
+Bhadradri Kothagudem,electricity,ST,7.799999999999997,True
+GHMC,electricity,ST,-0.30000000000001137,True
+Hanumakonda,electricity,ST,2.8000000000000114,True
+Jagitial,electricity,ST,5.099999999999994,True
+Jangaon,electricity,ST,3.299999999999997,True
+Jayashankar Bhupalpally,electricity,ST,7.299999999999997,True
+Jogulamba Gadwal,electricity,ST,4.799999999999997,True
+Kamareddy,electricity,ST,10.300000000000011,True
+Karimnagar,electricity,ST,3.5999999999999943,True
+Khammam,electricity,ST,6.599999999999994,True
+Kumarambheem Asifabad,electricity,ST,19.19999999999999,True
+Mahabubabad,electricity,ST,2.5,True
+Mahabubnagar,electricity,ST,5.700000000000003,True
+Mancherial,electricity,ST,12.599999999999994,True
+Medak,electricity,ST,5.6000000000000085,True
+Medchal Malkajgiri,electricity,ST,1.7999999999999972,True
+Mulugu,electricity,ST,10.200000000000003,True
+Nagarkurnool,electricity,ST,8.799999999999997,True
+Nalgonda,electricity,ST,2.200000000000003,True
+Narayanpet,electricity,ST,4.599999999999994,True
+Nirmal,electricity,ST,7.200000000000003,True
+Nizamabad,electricity,ST,2.5,True
+Peddapalli,electricity,ST,7.800000000000011,True
+Rajanna Sircilla,electricity,ST,2.6999999999999886,True
+Rangareddy,electricity,ST,-0.20000000000000284,True
+Sangareddy,electricity,ST,9.100000000000009,True
+Siddipet,electricity,ST,7.1000000000000085,True
+Suryapet,electricity,ST,5.799999999999997,True
+Vikarabad,electricity,ST,9.5,True
+Wanaparthy,electricity,ST,3.9000000000000057,True
+Warangal,electricity,ST,3.0999999999999943,True
+Yadadri Bhongir,electricity,ST,1.8999999999999915,True
+Adilabad,electricity,BC,3.0999999999999943,True
+Bhadradri Kothagudem,electricity,BC,-1.0,True
+GHMC,electricity,BC,-1.8000000000000114,True
+Hanumakonda,electricity,BC,1.4000000000000057,True
+Jagitial,electricity,BC,1.0999999999999943,True
+Jangaon,electricity,BC,1.7999999999999972,True
+Jayashankar Bhupalpally,electricity,BC,2.299999999999997,True
+Jogulamba Gadwal,electricity,BC,0.8999999999999915,True
+Kamareddy,electricity,BC,2.8000000000000114,True
+Karimnagar,electricity,BC,1.2999999999999972,True
+Khammam,electricity,BC,1.9000000000000057,True
+Kumarambheem Asifabad,electricity,BC,5.599999999999994,True
+Mahabubabad,electricity,BC,3.3999999999999915,True
+Mahabubnagar,electricity,BC,1.2999999999999972,True
+Mancherial,electricity,BC,1.5999999999999943,True
+Medak,electricity,BC,1.7000000000000028,True
+Medchal Malkajgiri,electricity,BC,0.19999999999998863,True
+Mulugu,electricity,BC,2.700000000000003,True
+Nagarkurnool,electricity,BC,2.9000000000000057,True
+Nalgonda,electricity,BC,1.5,True
+Narayanpet,electricity,BC,1.4000000000000057,True
+Nirmal,electricity,BC,1.1000000000000085,True
+Nizamabad,electricity,BC,0.5,True
+Peddapalli,electricity,BC,1.7000000000000028,True
+Rajanna Sircilla,electricity,BC,0.29999999999999716,True
+Rangareddy,electricity,BC,-1.4000000000000057,True
+Sangareddy,electricity,BC,2.799999999999997,True
+Siddipet,electricity,BC,1.1000000000000085,True
+Suryapet,electricity,BC,4.0,True
+Vikarabad,electricity,BC,2.3999999999999915,True
+Wanaparthy,electricity,BC,1.2999999999999972,True
+Warangal,electricity,BC,0.7999999999999972,True
+Yadadri Bhongir,electricity,BC,1.0,True
+Adilabad,wet_land,SC,2.0999999999999996,True
+Bhadradri Kothagudem,wet_land,SC,3.8,True
+GHMC,wet_land,SC,0.10000000000000003,True
+Hanumakonda,wet_land,SC,4.2,True
+Jagitial,wet_land,SC,9.900000000000002,True
+Jangaon,wet_land,SC,7.800000000000001,True
+Jayashankar Bhupalpally,wet_land,SC,7.3999999999999995,True
+Jogulamba Gadwal,wet_land,SC,6.199999999999999,True
+Kamareddy,wet_land,SC,6.299999999999999,True
+Karimnagar,wet_land,SC,5.100000000000001,True
+Khammam,wet_land,SC,7.1000000000000005,True
+Kumarambheem Asifabad,wet_land,SC,1.2999999999999998,True
+Mahabubabad,wet_land,SC,7.3,True
+Mahabubnagar,wet_land,SC,4.199999999999999,True
+Mancherial,wet_land,SC,1.7000000000000002,True
+Medak,wet_land,SC,5.0,True
+Medchal Malkajgiri,wet_land,SC,0.40000000000000013,True
+Mulugu,wet_land,SC,10.200000000000001,True
+Nagarkurnool,wet_land,SC,5.1,True
+Nalgonda,wet_land,SC,7.800000000000001,True
+Narayanpet,wet_land,SC,8.0,True
+Nirmal,wet_land,SC,1.3000000000000007,True
+Nizamabad,wet_land,SC,2.1000000000000014,True
+Peddapalli,wet_land,SC,7.1,True
+Rajanna Sircilla,wet_land,SC,9.8,True
+Rangareddy,wet_land,SC,0.09999999999999964,True
+Sangareddy,wet_land,SC,0.10000000000000053,True
+Siddipet,wet_land,SC,7.199999999999999,True
+Suryapet,wet_land,SC,13.0,True
+Vikarabad,wet_land,SC,4.499999999999999,True
+Wanaparthy,wet_land,SC,7.800000000000001,True
+Warangal,wet_land,SC,4.1,True
+Yadadri Bhongir,wet_land,SC,10.700000000000001,True
+Adilabad,wet_land,ST,1.5,True
+Bhadradri Kothagudem,wet_land,ST,-0.5,True
+GHMC,wet_land,ST,-0.29999999999999993,True
+Hanumakonda,wet_land,ST,1.9000000000000004,True
+Jagitial,wet_land,ST,7.600000000000001,True
+Jangaon,wet_land,ST,-2.0,True
+Jayashankar Bhupalpally,wet_land,ST,6.199999999999999,True
+Jogulamba Gadwal,wet_land,ST,4.999999999999999,True
+Kamareddy,wet_land,ST,3.6999999999999993,True
+Karimnagar,wet_land,ST,8.600000000000001,True
+Khammam,wet_land,ST,5.0,True
+Kumarambheem Asifabad,wet_land,ST,2.5,True
+Mahabubabad,wet_land,ST,-0.09999999999999964,True
+Mahabubnagar,wet_land,ST,2.5,True
+Mancherial,wet_land,ST,2.0,True
+Medak,wet_land,ST,6.899999999999999,True
+Medchal Malkajgiri,wet_land,ST,-1.4,True
+Mulugu,wet_land,ST,5.500000000000002,True
+Nagarkurnool,wet_land,ST,4.299999999999999,True
+Nalgonda,wet_land,ST,5.0,True
+Narayanpet,wet_land,ST,6.5,True
+Nirmal,wet_land,ST,2.500000000000001,True
+Nizamabad,wet_land,ST,0.0,True
+Peddapalli,wet_land,ST,4.5,True
+Rajanna Sircilla,wet_land,ST,6.100000000000001,True
+Rangareddy,wet_land,ST,-4.7,True
+Sangareddy,wet_land,ST,-1.0,True
+Siddipet,wet_land,ST,4.999999999999998,True
+Suryapet,wet_land,ST,4.300000000000001,True
+Vikarabad,wet_land,ST,3.0999999999999996,True
+Wanaparthy,wet_land,ST,6.100000000000001,True
+Warangal,wet_land,ST,-5.4,True
+Yadadri Bhongir,wet_land,ST,6.4,True
+Adilabad,wet_land,BC,1.1,True
+Bhadradri Kothagudem,wet_land,BC,2.3999999999999995,True
+GHMC,wet_land,BC,0.10000000000000003,True
+Hanumakonda,wet_land,BC,2.0,True
+Jagitial,wet_land,BC,9.400000000000002,True
+Jangaon,wet_land,BC,3.1999999999999993,True
+Jayashankar Bhupalpally,wet_land,BC,3.4000000000000004,True
+Jogulamba Gadwal,wet_land,BC,3.8999999999999986,True
+Kamareddy,wet_land,BC,3.6999999999999993,True
+Karimnagar,wet_land,BC,4.100000000000001,True
+Khammam,wet_land,BC,5.2,True
+Kumarambheem Asifabad,wet_land,BC,0.5,True
+Mahabubabad,wet_land,BC,2.9000000000000004,True
+Mahabubnagar,wet_land,BC,2.8999999999999995,True
+Mancherial,wet_land,BC,-0.6999999999999993,True
+Medak,wet_land,BC,2.3999999999999986,True
+Medchal Malkajgiri,wet_land,BC,-0.2999999999999998,True
+Mulugu,wet_land,BC,5.500000000000002,True
+Nagarkurnool,wet_land,BC,3.299999999999999,True
+Nalgonda,wet_land,BC,4.6,True
+Narayanpet,wet_land,BC,6.1000000000000005,True
+Nirmal,wet_land,BC,1.3000000000000007,True
+Nizamabad,wet_land,BC,3.500000000000001,True
+Peddapalli,wet_land,BC,3.6999999999999993,True
+Rajanna Sircilla,wet_land,BC,10.0,True
+Rangareddy,wet_land,BC,-0.7000000000000002,True
+Sangareddy,wet_land,BC,-0.5999999999999996,True
+Siddipet,wet_land,BC,5.399999999999999,True
+Suryapet,wet_land,BC,6.9,True
+Vikarabad,wet_land,BC,3.1999999999999993,True
+Wanaparthy,wet_land,BC,4.5,True
+Warangal,wet_land,BC,1.7000000000000002,True
+Yadadri Bhongir,wet_land,BC,7.9,True
+Adilabad,hut_dwelling,SC,5.299999999999999,False
+Bhadradri Kothagudem,hut_dwelling,SC,4.2,False
+GHMC,hut_dwelling,SC,-2.3,False
+Hanumakonda,hut_dwelling,SC,4.2,False
+Jagitial,hut_dwelling,SC,2.8000000000000003,False
+Jangaon,hut_dwelling,SC,3.2,False
+Jayashankar Bhupalpally,hut_dwelling,SC,13.299999999999999,False
+Jogulamba Gadwal,hut_dwelling,SC,10.1,False
+Kamareddy,hut_dwelling,SC,5.800000000000001,False
+Karimnagar,hut_dwelling,SC,3.0000000000000004,False
+Khammam,hut_dwelling,SC,3.4000000000000004,False
+Kumarambheem Asifabad,hut_dwelling,SC,5.199999999999999,False
+Mahabubabad,hut_dwelling,SC,5.4,False
+Mahabubnagar,hut_dwelling,SC,3.7,False
+Mancherial,hut_dwelling,SC,6.300000000000001,False
+Medak,hut_dwelling,SC,6.2,False
+Medchal Malkajgiri,hut_dwelling,SC,0.9999999999999998,False
+Mulugu,hut_dwelling,SC,14.2,False
+Nagarkurnool,hut_dwelling,SC,6.200000000000001,False
+Nalgonda,hut_dwelling,SC,5.199999999999999,False
+Narayanpet,hut_dwelling,SC,6.6,False
+Nirmal,hut_dwelling,SC,2.8999999999999995,False
+Nizamabad,hut_dwelling,SC,1.5,False
+Peddapalli,hut_dwelling,SC,4.9,False
+Rajanna Sircilla,hut_dwelling,SC,2.7,False
+Rangareddy,hut_dwelling,SC,-0.10000000000000053,False
+Sangareddy,hut_dwelling,SC,1.6999999999999997,False
+Siddipet,hut_dwelling,SC,3.5999999999999996,False
+Suryapet,hut_dwelling,SC,6.0,False
+Vikarabad,hut_dwelling,SC,1.9000000000000004,False
+Wanaparthy,hut_dwelling,SC,6.8,False
+Warangal,hut_dwelling,SC,5.9,False
+Yadadri Bhongir,hut_dwelling,SC,3.0999999999999996,False
+Adilabad,hut_dwelling,ST,9.5,False
+Bhadradri Kothagudem,hut_dwelling,ST,12.5,False
+GHMC,hut_dwelling,ST,-0.5999999999999996,False
+Hanumakonda,hut_dwelling,ST,2.3,False
+Jagitial,hut_dwelling,ST,9.7,False
+Jangaon,hut_dwelling,ST,4.1,False
+Jayashankar Bhupalpally,hut_dwelling,ST,16.6,False
+Jogulamba Gadwal,hut_dwelling,ST,15.100000000000001,False
+Kamareddy,hut_dwelling,ST,13.2,False
+Karimnagar,hut_dwelling,ST,3.1999999999999997,False
+Khammam,hut_dwelling,ST,4.2,False
+Kumarambheem Asifabad,hut_dwelling,ST,7.199999999999999,False
+Mahabubabad,hut_dwelling,ST,6.800000000000001,False
+Mahabubnagar,hut_dwelling,ST,2.4000000000000004,False
+Mancherial,hut_dwelling,ST,14.2,False
+Medak,hut_dwelling,ST,13.5,False
+Medchal Malkajgiri,hut_dwelling,ST,1.7,False
+Mulugu,hut_dwelling,ST,16.2,False
+Nagarkurnool,hut_dwelling,ST,6.700000000000001,False
+Nalgonda,hut_dwelling,ST,4.699999999999999,False
+Narayanpet,hut_dwelling,ST,5.4,False
+Nirmal,hut_dwelling,ST,10.600000000000001,False
+Nizamabad,hut_dwelling,ST,5.300000000000001,False
+Peddapalli,hut_dwelling,ST,7.199999999999999,False
+Rajanna Sircilla,hut_dwelling,ST,8.1,False
+Rangareddy,hut_dwelling,ST,-0.20000000000000018,False
+Sangareddy,hut_dwelling,ST,5.0,False
+Siddipet,hut_dwelling,ST,6.1,False
+Suryapet,hut_dwelling,ST,7.0,False
+Vikarabad,hut_dwelling,ST,3.2,False
+Wanaparthy,hut_dwelling,ST,3.8,False
+Warangal,hut_dwelling,ST,7.200000000000001,False
+Yadadri Bhongir,hut_dwelling,ST,2.5999999999999996,False
+Adilabad,hut_dwelling,BC,2.1999999999999997,False
+Bhadradri Kothagudem,hut_dwelling,BC,2.3,False
+GHMC,hut_dwelling,BC,-2.8999999999999995,False
+Hanumakonda,hut_dwelling,BC,1.0,False
+Jagitial,hut_dwelling,BC,1.2000000000000002,False
+Jangaon,hut_dwelling,BC,0.5999999999999996,False
+Jayashankar Bhupalpally,hut_dwelling,BC,3.8000000000000003,False
+Jogulamba Gadwal,hut_dwelling,BC,5.5,False
+Kamareddy,hut_dwelling,BC,2.5000000000000004,False
+Karimnagar,hut_dwelling,BC,0.8000000000000003,False
+Khammam,hut_dwelling,BC,1.4000000000000004,False
+Kumarambheem Asifabad,hut_dwelling,BC,1.7999999999999998,False
+Mahabubabad,hut_dwelling,BC,2.0999999999999996,False
+Mahabubnagar,hut_dwelling,BC,1.1,False
+Mancherial,hut_dwelling,BC,1.7999999999999998,False
+Medak,hut_dwelling,BC,2.3,False
+Medchal Malkajgiri,hut_dwelling,BC,0.30000000000000004,False
+Mulugu,hut_dwelling,BC,5.8999999999999995,False
+Nagarkurnool,hut_dwelling,BC,2.6,False
+Nalgonda,hut_dwelling,BC,1.6,False
+Narayanpet,hut_dwelling,BC,2.6000000000000005,False
+Nirmal,hut_dwelling,BC,-0.2999999999999998,False
+Nizamabad,hut_dwelling,BC,0.5,False
+Peddapalli,hut_dwelling,BC,2.1,False
+Rajanna Sircilla,hut_dwelling,BC,0.7999999999999998,False
+Rangareddy,hut_dwelling,BC,-1.2000000000000002,False
+Sangareddy,hut_dwelling,BC,0.5,False
+Siddipet,hut_dwelling,BC,1.0,False
+Suryapet,hut_dwelling,BC,2.1,False
+Vikarabad,hut_dwelling,BC,1.1,False
+Wanaparthy,hut_dwelling,BC,2.0999999999999996,False
+Warangal,hut_dwelling,BC,1.1999999999999997,False
+Yadadri Bhongir,hut_dwelling,BC,0.6000000000000001,False
+Adilabad,construction_worker,SC,0.9999999999999996,False
+Bhadradri Kothagudem,construction_worker,SC,4.6,False
+GHMC,construction_worker,SC,3.0,False
+Hanumakonda,construction_worker,SC,5.5,False
+Jagitial,construction_worker,SC,5.1,False
+Jangaon,construction_worker,SC,6.9,False
+Jayashankar Bhupalpally,construction_worker,SC,1.4,False
+Jogulamba Gadwal,construction_worker,SC,3.9000000000000004,False
+Kamareddy,construction_worker,SC,1.4,False
+Karimnagar,construction_worker,SC,6.1,False
+Khammam,construction_worker,SC,3.8,False
+Kumarambheem Asifabad,construction_worker,SC,-4.799999999999999,False
+Mahabubabad,construction_worker,SC,5.5,False
+Mahabubnagar,construction_worker,SC,10.299999999999999,False
+Mancherial,construction_worker,SC,4.699999999999999,False
+Medak,construction_worker,SC,3.0,False
+Medchal Malkajgiri,construction_worker,SC,6.700000000000001,False
+Mulugu,construction_worker,SC,0.19999999999999996,False
+Nagarkurnool,construction_worker,SC,7.800000000000001,False
+Nalgonda,construction_worker,SC,4.3,False
+Narayanpet,construction_worker,SC,8.8,False
+Nirmal,construction_worker,SC,-1.4,False
+Nizamabad,construction_worker,SC,1.1999999999999997,False
+Peddapalli,construction_worker,SC,6.0,False
+Rajanna Sircilla,construction_worker,SC,5.7,False
+Rangareddy,construction_worker,SC,3.4999999999999996,False
+Sangareddy,construction_worker,SC,1.5999999999999999,False
+Siddipet,construction_worker,SC,4.8999999999999995,False
+Suryapet,construction_worker,SC,5.2,False
+Vikarabad,construction_worker,SC,2.5,False
+Wanaparthy,construction_worker,SC,10.5,False
+Warangal,construction_worker,SC,5.1,False
+Yadadri Bhongir,construction_worker,SC,6.0,False
+Adilabad,construction_worker,ST,-2.8,False
+Bhadradri Kothagudem,construction_worker,ST,-0.7,False
+GHMC,construction_worker,ST,4.7,False
+Hanumakonda,construction_worker,ST,14.1,False
+Jagitial,construction_worker,ST,1.4,False
+Jangaon,construction_worker,ST,2.1,False
+Jayashankar Bhupalpally,construction_worker,ST,0.39999999999999997,False
+Jogulamba Gadwal,construction_worker,ST,2.3,False
+Kamareddy,construction_worker,ST,0.3999999999999999,False
+Karimnagar,construction_worker,ST,9.1,False
+Khammam,construction_worker,ST,1.0,False
+Kumarambheem Asifabad,construction_worker,ST,-9.6,False
+Mahabubabad,construction_worker,ST,1.2,False
+Mahabubnagar,construction_worker,ST,25.0,False
+Mancherial,construction_worker,ST,0.8999999999999999,False
+Medak,construction_worker,ST,2.3,False
+Medchal Malkajgiri,construction_worker,ST,7.200000000000001,False
+Mulugu,construction_worker,ST,-0.7000000000000001,False
+Nagarkurnool,construction_worker,ST,7.1000000000000005,False
+Nalgonda,construction_worker,ST,1.9000000000000001,False
+Narayanpet,construction_worker,ST,23.400000000000002,False
+Nirmal,construction_worker,ST,-2.4,False
+Nizamabad,construction_worker,ST,-0.5,False
+Peddapalli,construction_worker,ST,4.5,False
+Rajanna Sircilla,construction_worker,ST,0.6000000000000001,False
+Rangareddy,construction_worker,ST,4.800000000000001,False
+Sangareddy,construction_worker,ST,0.3999999999999999,False
+Siddipet,construction_worker,ST,3.8999999999999995,False
+Suryapet,construction_worker,ST,0.8999999999999999,False
+Vikarabad,construction_worker,ST,22.5,False
+Wanaparthy,construction_worker,ST,24.7,False
+Warangal,construction_worker,ST,1.4,False
+Yadadri Bhongir,construction_worker,ST,2.2,False
+Adilabad,construction_worker,BC,-0.20000000000000018,False
+Bhadradri Kothagudem,construction_worker,BC,3.6999999999999997,False
+GHMC,construction_worker,BC,1.7999999999999998,False
+Hanumakonda,construction_worker,BC,2.4000000000000004,False
+Jagitial,construction_worker,BC,3.0,False
+Jangaon,construction_worker,BC,2.8,False
+Jayashankar Bhupalpally,construction_worker,BC,0.8999999999999999,False
+Jogulamba Gadwal,construction_worker,BC,1.7999999999999998,False
+Kamareddy,construction_worker,BC,1.4,False
+Karimnagar,construction_worker,BC,2.7,False
+Khammam,construction_worker,BC,3.5,False
+Kumarambheem Asifabad,construction_worker,BC,-7.1,False
+Mahabubabad,construction_worker,BC,3.4000000000000004,False
+Mahabubnagar,construction_worker,BC,5.4,False
+Mancherial,construction_worker,BC,3.9,False
+Medak,construction_worker,BC,2.3,False
+Medchal Malkajgiri,construction_worker,BC,3.6,False
+Mulugu,construction_worker,BC,0.09999999999999987,False
+Nagarkurnool,construction_worker,BC,4.4,False
+Nalgonda,construction_worker,BC,2.0999999999999996,False
+Narayanpet,construction_worker,BC,3.0999999999999996,False
+Nirmal,construction_worker,BC,-0.5999999999999996,False
+Nizamabad,construction_worker,BC,1.0,False
+Peddapalli,construction_worker,BC,2.2,False
+Rajanna Sircilla,construction_worker,BC,2.2,False
+Rangareddy,construction_worker,BC,1.9,False
+Sangareddy,construction_worker,BC,1.2,False
+Siddipet,construction_worker,BC,2.5999999999999996,False
+Suryapet,construction_worker,BC,2.9000000000000004,False
+Vikarabad,construction_worker,BC,1.8,False
+Wanaparthy,construction_worker,BC,5.8999999999999995,False
+Warangal,construction_worker,BC,2.0,False
+Yadadri Bhongir,construction_worker,BC,2.3,False
+Adilabad,tap_within_house,SC,3.8999999999999986,True
+Bhadradri Kothagudem,tap_within_house,SC,-3.6000000000000085,True
+GHMC,tap_within_house,SC,-1.6000000000000085,True
+Hanumakonda,tap_within_house,SC,-0.5999999999999943,True
+Jagitial,tap_within_house,SC,-8.399999999999999,True
+Jangaon,tap_within_house,SC,-1.0999999999999943,True
+Jayashankar Bhupalpally,tap_within_house,SC,-0.30000000000001137,True
+Jogulamba Gadwal,tap_within_house,SC,2.200000000000003,True
+Kamareddy,tap_within_house,SC,-1.5999999999999943,True
+Karimnagar,tap_within_house,SC,-1.5,True
+Khammam,tap_within_house,SC,-9.599999999999994,True
+Kumarambheem Asifabad,tap_within_house,SC,-1.8999999999999986,True
+Mahabubabad,tap_within_house,SC,1.0,True
+Mahabubnagar,tap_within_house,SC,1.0,True
+Mancherial,tap_within_house,SC,-5.900000000000006,True
+Medak,tap_within_house,SC,-3.700000000000003,True
+Medchal Malkajgiri,tap_within_house,SC,-3.6000000000000085,True
+Mulugu,tap_within_house,SC,2.0999999999999943,True
+Nagarkurnool,tap_within_house,SC,4.8999999999999915,True
+Nalgonda,tap_within_house,SC,-0.7999999999999972,True
+Narayanpet,tap_within_house,SC,7.799999999999997,True
+Nirmal,tap_within_house,SC,6.299999999999997,True
+Nizamabad,tap_within_house,SC,-8.100000000000009,True
+Peddapalli,tap_within_house,SC,-3.799999999999997,True
+Rajanna Sircilla,tap_within_house,SC,-1.7999999999999972,True
+Rangareddy,tap_within_house,SC,-8.299999999999997,True
+Sangareddy,tap_within_house,SC,-6.700000000000003,True
+Siddipet,tap_within_house,SC,-3.3999999999999915,True
+Suryapet,tap_within_house,SC,-6.700000000000003,True
+Vikarabad,tap_within_house,SC,-1.1000000000000085,True
+Wanaparthy,tap_within_house,SC,5.200000000000003,True
+Warangal,tap_within_house,SC,-1.9000000000000057,True
+Yadadri Bhongir,tap_within_house,SC,0.7999999999999972,True
+Adilabad,tap_within_house,ST,10.299999999999997,True
+Bhadradri Kothagudem,tap_within_house,ST,5.099999999999994,True
+GHMC,tap_within_house,ST,1.1999999999999886,True
+Hanumakonda,tap_within_house,ST,-1.0999999999999943,True
+Jagitial,tap_within_house,ST,1.6000000000000014,True
+Jangaon,tap_within_house,ST,-3.6999999999999886,True
+Jayashankar Bhupalpally,tap_within_house,ST,-0.10000000000000853,True
+Jogulamba Gadwal,tap_within_house,ST,9.799999999999997,True
+Kamareddy,tap_within_house,ST,6.5,True
+Karimnagar,tap_within_house,ST,-0.4000000000000057,True
+Khammam,tap_within_house,ST,-7.0,True
+Kumarambheem Asifabad,tap_within_house,ST,12.700000000000003,True
+Mahabubabad,tap_within_house,ST,1.2000000000000028,True
+Mahabubnagar,tap_within_house,ST,2.799999999999997,True
+Mancherial,tap_within_house,ST,0.7999999999999972,True
+Medak,tap_within_house,ST,1.7000000000000028,True
+Medchal Malkajgiri,tap_within_house,ST,1.0,True
+Mulugu,tap_within_house,ST,10.199999999999996,True
+Nagarkurnool,tap_within_house,ST,12.700000000000003,True
+Nalgonda,tap_within_house,ST,0.7999999999999972,True
+Narayanpet,tap_within_house,ST,-0.09999999999999432,True
+Nirmal,tap_within_house,ST,6.099999999999994,True
+Nizamabad,tap_within_house,ST,-5.0,True
+Peddapalli,tap_within_house,ST,-3.0,True
+Rajanna Sircilla,tap_within_house,ST,7.299999999999997,True
+Rangareddy,tap_within_house,ST,-5.5,True
+Sangareddy,tap_within_house,ST,0.9000000000000057,True
+Siddipet,tap_within_house,ST,1.6000000000000085,True
+Suryapet,tap_within_house,ST,-12.100000000000009,True
+Vikarabad,tap_within_house,ST,6.799999999999997,True
+Wanaparthy,tap_within_house,ST,8.200000000000003,True
+Warangal,tap_within_house,ST,0.3999999999999915,True
+Yadadri Bhongir,tap_within_house,ST,2.6000000000000085,True
+Adilabad,tap_within_house,BC,0.19999999999999574,True
+Bhadradri Kothagudem,tap_within_house,BC,-3.299999999999997,True
+GHMC,tap_within_house,BC,-3.8000000000000114,True
+Hanumakonda,tap_within_house,BC,-2.0999999999999943,True
+Jagitial,tap_within_house,BC,-1.1000000000000014,True
+Jangaon,tap_within_house,BC,-3.799999999999997,True
+Jayashankar Bhupalpally,tap_within_house,BC,-0.4000000000000057,True
+Jogulamba Gadwal,tap_within_house,BC,1.8999999999999915,True
+Kamareddy,tap_within_house,BC,-0.20000000000000284,True
+Karimnagar,tap_within_house,BC,-1.4000000000000057,True
+Khammam,tap_within_house,BC,-6.700000000000003,True
+Kumarambheem Asifabad,tap_within_house,BC,-0.6999999999999957,True
+Mahabubabad,tap_within_house,BC,-1.5999999999999943,True
+Mahabubnagar,tap_within_house,BC,-0.8000000000000114,True
+Mancherial,tap_within_house,BC,-3.6000000000000014,True
+Medak,tap_within_house,BC,-3.5,True
+Medchal Malkajgiri,tap_within_house,BC,-2.799999999999997,True
+Mulugu,tap_within_house,BC,3.799999999999997,True
+Nagarkurnool,tap_within_house,BC,2.5999999999999943,True
+Nalgonda,tap_within_house,BC,-1.2999999999999972,True
+Narayanpet,tap_within_house,BC,1.0999999999999943,True
+Nirmal,tap_within_house,BC,4.0,True
+Nizamabad,tap_within_house,BC,-3.700000000000003,True
+Peddapalli,tap_within_house,BC,-0.5999999999999943,True
+Rajanna Sircilla,tap_within_house,BC,-2.799999999999997,True
+Rangareddy,tap_within_house,BC,-5.1000000000000085,True
+Sangareddy,tap_within_house,BC,-7.799999999999997,True
+Siddipet,tap_within_house,BC,-2.0999999999999943,True
+Suryapet,tap_within_house,BC,-7.1000000000000085,True
+Vikarabad,tap_within_house,BC,1.2999999999999972,True
+Wanaparthy,tap_within_house,BC,3.0,True
+Warangal,tap_within_house,BC,-2.3000000000000114,True
+Yadadri Bhongir,tap_within_house,BC,0.5,True

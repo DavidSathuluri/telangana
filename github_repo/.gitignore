@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Large raw external data
+data/external/*.nc
+data/external/*.grib
+data/external/*.grib2
+data/external/*.tif
+data/external/*.tiff
+data/external/*.zip
+
+# Temporary files
+*.tmp
+*.temp
+~$*

@@ -1,0 +1,7 @@
+model_1,model_2,spearman_rho
+model_A,model_B,0.9836229946524064
+model_A,model_C,0.9906417112299466
+model_A,model_D,0.9014037433155081
+model_B,model_C,0.9852941176470589
+model_B,model_D,0.8987299465240643
+model_C,model_D,0.8960561497326204
