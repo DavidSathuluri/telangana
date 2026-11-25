@@ -2,6 +2,8 @@
 
 This repository contains the reproducible analysis pipeline for a study of caste-differentiated heat vulnerability across 33 Telangana SEEEPC study units.
 
+> **Repository status:** This is a working reproducibility repository associated with a manuscript in preparation. File names, figure numbering and manuscript text may change during co-author review and journal submission.
+
 ## Overview
 
 The analysis asks how caste structures the geography and mechanisms of extreme-heat vulnerability in Telangana.
@@ -20,7 +22,7 @@ The repository is organized around one reproducible script per analytical stage.
 ## Repository structure
 
 ```text
-telangana-caste-heat-vulnerability/
+telangana/
 ├── README.md
 ├── requirements.txt
 ├── CITATION.cff
@@ -100,7 +102,7 @@ The repository includes:
 - Moran's I;
 - OLS, spatial-lag and spatial-error models.
 
-Spatial models are interpreted as tests of spatial structure, not as causal estimates of caste effects.
+Spatial models are interpreted as tests of spatial structure and association, not as causal estimates of caste effects.
 
 ### 5. Supplementary PM2.5 analysis
 
@@ -112,6 +114,10 @@ Large raw gridded PM2.5 files are not redistributed in this lightweight reposito
 
 ## Reproducing the analysis
 
+This repository reproduces the manuscript analyses and figures from the included analysis-ready district-level datasets.
+
+Large raw climate and air-pollution files used during preprocessing are not redistributed here; their role and provenance are documented in `data/external/README.md`.
+
 From the repository root, run:
 
 ```powershell
@@ -120,12 +126,14 @@ python .\scripts\run_all.py
 
 The pipeline executes all eight analytical stages in sequence and stops if any stage fails.
 
-Individual scripts may also be run separately, for example:
+Individual scripts can also be run separately. For example:
 
 ```powershell
 python .\scripts\01_build_caste_blind_hvi.py
 python .\scripts\05_spatial_analysis.py
 ```
+
+The workflow was developed and tested on Windows using Python 3.14. Required Python packages are listed in `requirements.txt`.
 
 ## Expected key checks
 
@@ -144,13 +152,13 @@ Exact numerical results are written to `results/tables/` and `results/robustness
 
 The pipeline generates:
 
-- Figure 1 — caste-blind HVI;
-- Figure 2 — caste-blind HVI and SC+ST population share;
-- Figure 3 — within-district caste gaps in heat-relevant mechanisms;
-- Figure 4 — caste-specific HVI;
-- Figure S1 — PM2.5 and joint heat–PM2.5 exposure;
-- Figure S2 — AirNow–CREA consistency assessment;
-- Figure S3 — joint environmental exposure and caste composition.
+- **Figure 1** — caste-blind HVI;
+- **Figure 2** — caste-blind HVI and SC+ST population share;
+- **Figure 3** — within-district caste gaps in heat-relevant mechanisms;
+- **Figure 4** — caste-specific HVI;
+- **Figure S1** — PM2.5 and joint heat–PM2.5 exposure;
+- **Figure S2** — AirNow–CREA consistency assessment;
+- **Figure S3** — joint environmental exposure and caste composition.
 
 PNG and PDF versions are written to `figures/`.
 
@@ -158,9 +166,17 @@ PNG and PDF versions are written to `figures/`.
 
 The social data are derived from the Telangana Socio Economic, Education, Employment, Political and Caste Survey (SEEEPC) district tables used in the study.
 
-The repository contains analysis-ready district-level files needed to reproduce the reported statistical analyses and figures.
+The repository contains the analysis-ready district-level files required to reproduce the reported statistical analyses and figures.
 
 Large external raw climate and PM2.5 files are excluded from Git because of file size and redistribution considerations. Their role in the workflow is documented in `data/external/README.md`.
+
+## Reproducibility scope
+
+This repository is designed to reproduce the manuscript from included analysis-ready district-level inputs.
+
+It does not currently constitute a complete raw-download-to-final-analysis workflow for every external climate and air-pollution product.
+
+This distinction is intentional and should be retained in manuscript data and code availability statements.
 
 ## Interpretation
 
@@ -177,6 +193,10 @@ District-level associations should not be interpreted as individual-level effect
 
 Citation metadata are provided in `CITATION.cff`.
 
+Before public release, update the repository URL and manuscript citation details in `CITATION.cff`.
+
 ## License
 
-Code in this repository is released under the MIT License unless otherwise noted. Data remain subject to the terms and attribution requirements of their original sources.
+Code in this repository is released under the MIT License unless otherwise noted.
+
+Data remain subject to the terms, licensing conditions and attribution requirements of their original sources.
