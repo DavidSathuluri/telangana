@@ -1,0 +1,64 @@
+M09B DIRECT HEAT–CASTE RESULTS
+
+PRIMARY ASSOCIATIONS
+    metric     predictor  n       rho  p_nominal  p_BH_all_54
+    days40            SC 33  0.158779   0.377471     0.599513
+    days40            ST 33  0.176013   0.327180     0.588528
+    days40            BC 33 -0.029584   0.870181     0.882578
+    days40            OC 33 -0.263105   0.139046     0.536320
+    days40         SC+ST 33  0.272461   0.125027     0.531171
+    days40 log_SCST_rest 33  0.276951   0.118685     0.531171
+imd_days40            SC 33  0.031268   0.862857     0.882578
+imd_days40            ST 33 -0.213271   0.233387     0.547953
+imd_days40            BC 33  0.225119   0.207818     0.547953
+imd_days40            OC 33 -0.052667   0.770987     0.882578
+imd_days40         SC+ST 33 -0.186194   0.299517     0.588528
+imd_days40 log_SCST_rest 33 -0.183003   0.308023     0.588528
+
+POPULATION-WEIGHTED HEAT
+    metric      group  population  weighted_mean  gap_vs_OC
+    days40         SC     6191294      14.735012   4.362729
+    days40         ST     3708408      16.712928   6.340644
+    days40         BC    20037668      13.999054   3.626771
+    days40         OC     5613389      10.372284   0.000000
+    days40      SC+ST     9899702      15.475935   5.103652
+    days40 All groups    35550759      13.837657   3.465373
+imd_days40         SC     6191294      35.738341   1.364888
+imd_days40         ST     3708408      35.315677   0.942224
+imd_days40         BC    20037668      35.957458   1.584005
+imd_days40         OC     5613389      34.373453   0.000000
+imd_days40      SC+ST     9899702      35.580012   1.206559
+imd_days40 All groups    35550759      35.602241   1.228788
+
+SPATIAL MODELS
+    metric        method      coef        lo       hi  p_nominal  spatial_parameter
+    days40           OLS  3.123979 -0.157915 6.405873   0.061350                NaN
+    days40       OLS_HC3  3.123979 -0.088252 6.336210   0.056231                NaN
+    days40   Spatial lag  0.470371 -0.707428 1.648169   0.433772           0.924600
+    days40 Spatial error  0.367479 -1.476982 2.211939   0.696168           0.930107
+imd_days40           OLS -0.214650 -3.522270 3.092970   0.895558                NaN
+imd_days40       OLS_HC3 -0.214650 -5.242063 4.812763   0.931169                NaN
+imd_days40   Spatial lag -0.627425 -1.767606 0.512755   0.280784           0.946620
+imd_days40 Spatial error -0.957215 -2.746701 0.832272   0.294443           0.947335
+
+MORAN DIAGNOSTICS
+    metric                 variable  moran_i  p_perm
+    shared                       SC 0.152688  0.0876
+    shared                       ST 0.512768  0.0003
+    shared                       BC 0.530080  0.0001
+    shared                       OC 0.351963  0.0015
+    shared                    SC+ST 0.529147  0.0001
+    days40                     heat 0.812154  0.0001
+    days40             OLS residual 0.771308  0.0001
+    days40   Spatial lag innovation 0.165133  0.0668
+    days40 Spatial error innovation 0.171935  0.0564
+imd_days40                     heat 0.767651  0.0001
+imd_days40             OLS residual 0.768410  0.0001
+imd_days40   Spatial lag innovation 0.223830  0.0152
+imd_days40 Spatial error innovation 0.225859  0.0135
+
+WARNINGS
+days40 Spatial error: Method 'bounded' does not support relative tolerance in x; defaulting to absolute tolerance.
+imd_days40 Spatial error: Method 'bounded' does not support relative tolerance in x; defaulting to absolute tolerance.
+
+Geographical heat exposure assigned at district level, not observed personal heat exposure. Population weights are 2024 counts applied to 2001–2024 climatology; not historical population exposure estimates. No causal inference. IMD coarse approximation. Spatial lag coefficient is not total impact. Eastern climate coverage corrected; review model assumptions.

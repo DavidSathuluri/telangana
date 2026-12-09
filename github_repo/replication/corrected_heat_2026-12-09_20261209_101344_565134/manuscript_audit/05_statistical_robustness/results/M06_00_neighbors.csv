@@ -1,0 +1,34 @@
+district,n_neighbors,neighbors
+Adilabad,2,Kumarambheem Asifabad; Nirmal
+Bhadradri Kothagudem,3,Khammam; Mahabubabad; Mulugu
+GHMC,3,Medchal Malkajgiri; Rangareddy; Sangareddy
+Hanumakonda,6,Jangaon; Jayashankar Bhupalpally; Karimnagar; Mulugu; Siddipet; Warangal
+Jagitial,6,Karimnagar; Mancherial; Nirmal; Nizamabad; Peddapalli; Rajanna Sircilla
+Jangaon,6,Hanumakonda; Mahabubabad; Siddipet; Suryapet; Warangal; Yadadri Bhongir
+Jayashankar Bhupalpally,5,Hanumakonda; Karimnagar; Mancherial; Mulugu; Peddapalli
+Jogulamba Gadwal,2,Narayanpet; Wanaparthy
+Kamareddy,5,Medak; Nizamabad; Rajanna Sircilla; Sangareddy; Siddipet
+Karimnagar,6,Hanumakonda; Jagitial; Jayashankar Bhupalpally; Peddapalli; Rajanna Sircilla; Siddipet
+Khammam,3,Bhadradri Kothagudem; Mahabubabad; Suryapet
+Kumarambheem Asifabad,3,Adilabad; Mancherial; Nirmal
+Mahabubabad,6,Bhadradri Kothagudem; Jangaon; Khammam; Mulugu; Suryapet; Warangal
+Mahabubnagar,5,Nagarkurnool; Narayanpet; Rangareddy; Vikarabad; Wanaparthy
+Mancherial,5,Jagitial; Jayashankar Bhupalpally; Kumarambheem Asifabad; Nirmal; Peddapalli
+Medak,4,Kamareddy; Medchal Malkajgiri; Sangareddy; Siddipet
+Medchal Malkajgiri,6,GHMC; Medak; Rangareddy; Sangareddy; Siddipet; Yadadri Bhongir
+Mulugu,5,Bhadradri Kothagudem; Hanumakonda; Jayashankar Bhupalpally; Mahabubabad; Warangal
+Nagarkurnool,4,Mahabubnagar; Nalgonda; Rangareddy; Wanaparthy
+Nalgonda,4,Nagarkurnool; Rangareddy; Suryapet; Yadadri Bhongir
+Narayanpet,4,Jogulamba Gadwal; Mahabubnagar; Vikarabad; Wanaparthy
+Nirmal,5,Adilabad; Jagitial; Kumarambheem Asifabad; Mancherial; Nizamabad
+Nizamabad,4,Jagitial; Kamareddy; Nirmal; Rajanna Sircilla
+Peddapalli,4,Jagitial; Jayashankar Bhupalpally; Karimnagar; Mancherial
+Rajanna Sircilla,5,Jagitial; Kamareddy; Karimnagar; Nizamabad; Siddipet
+Rangareddy,8,GHMC; Mahabubnagar; Medchal Malkajgiri; Nagarkurnool; Nalgonda; Sangareddy; Vikarabad; Yadadri Bhongir
+Sangareddy,6,GHMC; Kamareddy; Medak; Medchal Malkajgiri; Rangareddy; Vikarabad
+Siddipet,8,Hanumakonda; Jangaon; Kamareddy; Karimnagar; Medak; Medchal Malkajgiri; Rajanna Sircilla; Yadadri Bhongir
+Suryapet,5,Jangaon; Khammam; Mahabubabad; Nalgonda; Yadadri Bhongir
+Vikarabad,4,Mahabubnagar; Narayanpet; Rangareddy; Sangareddy
+Wanaparthy,4,Jogulamba Gadwal; Mahabubnagar; Nagarkurnool; Narayanpet
+Warangal,4,Hanumakonda; Jangaon; Mahabubabad; Mulugu
+Yadadri Bhongir,6,Jangaon; Medchal Malkajgiri; Nalgonda; Rangareddy; Siddipet; Suryapet

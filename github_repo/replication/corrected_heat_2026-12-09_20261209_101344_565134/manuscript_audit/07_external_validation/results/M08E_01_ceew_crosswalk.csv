@@ -1,0 +1,34 @@
+ceew_district,ceew_risk,ceew_rank,district,crosswalk_note,broader_include,conservative_include,source_url,pdf_page
+Jagitial,0.886129632,1,Jagitial,Name match; boundary identity not verified,True,True,https://www.ceew.in/sites/default/files/annexure-1-state-wise-handbooks-of-heat-risk.pdf,43
+Karimnagar,0.871888737,2,Karimnagar,Name match; boundary identity not verified,True,True,https://www.ceew.in/sites/default/files/annexure-1-state-wise-handbooks-of-heat-risk.pdf,43
+Nizamabad,0.869406228,3,Nizamabad,Name match; boundary identity not verified,True,True,https://www.ceew.in/sites/default/files/annexure-1-state-wise-handbooks-of-heat-risk.pdf,43
+Medak,0.86449094,4,Medak,Name match; boundary identity not verified,True,True,https://www.ceew.in/sites/default/files/annexure-1-state-wise-handbooks-of-heat-risk.pdf,43
+Sangareddy,0.852606011,5,Sangareddy,Our unit excludes GHMC overlap; boundary mismatch,True,False,https://www.ceew.in/sites/default/files/annexure-1-state-wise-handbooks-of-heat-risk.pdf,43
+Adilabad,0.850566865,6,Adilabad,Name match; boundary identity not verified,True,True,https://www.ceew.in/sites/default/files/annexure-1-state-wise-handbooks-of-heat-risk.pdf,44
+Peddapalli,0.849280815,7,Peddapalli,Name match; boundary identity not verified,True,True,https://www.ceew.in/sites/default/files/annexure-1-state-wise-handbooks-of-heat-risk.pdf,44
+Nirmal,0.848553429,8,Nirmal,Name match; boundary identity not verified,True,True,https://www.ceew.in/sites/default/files/annexure-1-state-wise-handbooks-of-heat-risk.pdf,44
+Rajanna Sircilla,0.843227858,9,Rajanna Sircilla,Name match; boundary identity not verified,True,True,https://www.ceew.in/sites/default/files/annexure-1-state-wise-handbooks-of-heat-risk.pdf,44
+Mahabubnagar,0.832973412,10,Mahabubnagar,Name match; boundary identity not verified,True,True,https://www.ceew.in/sites/default/files/annexure-1-state-wise-handbooks-of-heat-risk.pdf,44
+Mancherial,0.832772136,11,Mancherial,Name match; boundary identity not verified,True,True,https://www.ceew.in/sites/default/files/annexure-1-state-wise-handbooks-of-heat-risk.pdf,44
+Kamareddy,0.83214539,12,Kamareddy,Name match; boundary identity not verified,True,True,https://www.ceew.in/sites/default/files/annexure-1-state-wise-handbooks-of-heat-risk.pdf,44
+Vikarabad,0.82789539,13,Vikarabad,Name match; boundary identity not verified,True,True,https://www.ceew.in/sites/default/files/annexure-1-state-wise-handbooks-of-heat-risk.pdf,44
+Ranga Reddy,0.825154815,14,Rangareddy,Our unit excludes GHMC overlap; boundary mismatch,True,False,https://www.ceew.in/sites/default/files/annexure-1-state-wise-handbooks-of-heat-risk.pdf,44
+Kumuram Bheem Asifabad,0.821715773,15,Kumarambheem Asifabad,Name match; boundary identity not verified,True,True,https://www.ceew.in/sites/default/files/annexure-1-state-wise-handbooks-of-heat-risk.pdf,44
+Hyderabad,0.808575625,16,Hyderabad,Excluded: Hyderabad district is not GHMC,False,False,https://www.ceew.in/sites/default/files/annexure-1-state-wise-handbooks-of-heat-risk.pdf,44
+Siddipet,0.805628253,17,Siddipet,Name match; boundary identity not verified,True,True,https://www.ceew.in/sites/default/files/annexure-1-state-wise-handbooks-of-heat-risk.pdf,44
+Medchal Malkajgiri,0.805076531,18,Medchal Malkajgiri,Our unit excludes GHMC overlap; boundary mismatch,True,False,https://www.ceew.in/sites/default/files/annexure-1-state-wise-handbooks-of-heat-risk.pdf,44
+Wanaparthy,0.804982506,19,Wanaparthy,Name match; boundary identity not verified,True,True,https://www.ceew.in/sites/default/files/annexure-1-state-wise-handbooks-of-heat-risk.pdf,44
+Warangal Urban,0.802655082,20,Hanumakonda,Provisional historical name mapping; boundary equivalence unverified,True,False,https://www.ceew.in/sites/default/files/annexure-1-state-wise-handbooks-of-heat-risk.pdf,44
+Khammam,0.798545892,21,Khammam,Name match; boundary identity not verified,True,True,https://www.ceew.in/sites/default/files/annexure-1-state-wise-handbooks-of-heat-risk.pdf,44
+Jogulamba Gadwal,0.796735569,22,Jogulamba Gadwal,Name match; boundary identity not verified,True,True,https://www.ceew.in/sites/default/files/annexure-1-state-wise-handbooks-of-heat-risk.pdf,44
+Jayashankar,0.794683815,23,Jayashankar Bhupalpally,Name match; boundary identity not verified,True,True,https://www.ceew.in/sites/default/files/annexure-1-state-wise-handbooks-of-heat-risk.pdf,44
+Bhadradri Kothagudem,0.768957018,24,Bhadradri Kothagudem,Name match; boundary identity not verified,True,True,https://www.ceew.in/sites/default/files/annexure-1-state-wise-handbooks-of-heat-risk.pdf,44
+Nagarkurnool,0.766134622,25,Nagarkurnool,Name match; boundary identity not verified,True,True,https://www.ceew.in/sites/default/files/annexure-1-state-wise-handbooks-of-heat-risk.pdf,44
+Warangal Rural,0.762102218,26,Warangal,Provisional historical name mapping; boundary equivalence unverified,True,False,https://www.ceew.in/sites/default/files/annexure-1-state-wise-handbooks-of-heat-risk.pdf,44
+Jangoan,0.758870527,27,Jangaon,Name match; boundary identity not verified,True,True,https://www.ceew.in/sites/default/files/annexure-1-state-wise-handbooks-of-heat-risk.pdf,44
+Yadadri Bhuvanagiri,0.758144938,28,Yadadri Bhongir,Name match; boundary identity not verified,True,True,https://www.ceew.in/sites/default/files/annexure-1-state-wise-handbooks-of-heat-risk.pdf,44
+Nalgonda,0.757846518,29,Nalgonda,Name match; boundary identity not verified,True,True,https://www.ceew.in/sites/default/files/annexure-1-state-wise-handbooks-of-heat-risk.pdf,44
+Narayanpet,0.740306674,30,Narayanpet,Name match; boundary identity not verified,True,True,https://www.ceew.in/sites/default/files/annexure-1-state-wise-handbooks-of-heat-risk.pdf,44
+Suryapet,0.734117711,31,Suryapet,Name match; boundary identity not verified,True,True,https://www.ceew.in/sites/default/files/annexure-1-state-wise-handbooks-of-heat-risk.pdf,44
+Mahabubabad,0.729745631,32,Mahabubabad,Name match; boundary identity not verified,True,True,https://www.ceew.in/sites/default/files/annexure-1-state-wise-handbooks-of-heat-risk.pdf,44
+Mulugu,0.705392492,33,Mulugu,Name match; boundary identity not verified,True,True,https://www.ceew.in/sites/default/files/annexure-1-state-wise-handbooks-of-heat-risk.pdf,44

@@ -1,0 +1,6 @@
+dataset,method,indicator_a,indicator_b,correlation
+district,pearson,disabled_male,disabled_female,0.9747295122234743
+district,spearman,disabled_male,disabled_female,0.9651241045764359
+pooled_group,pearson,disabled_male,disabled_female,0.9455216820969451
+pooled_group,spearman,disabled_male,disabled_female,0.9467100959027993
+pooled_group,spearman,hut_dwelling,electricity,-0.8189349352875407

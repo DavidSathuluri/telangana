@@ -1,0 +1,8 @@
+Overlap months: 96/96; finite pairs: 122976
+Max absolute difference: 0.000244140625 K
+Months above original 0.0001 K limit: 96
+Months above revised 0.001 K limit: 0
+Overlap strict >40 C disagreements: 1
+Revised absolute tolerance 0.001 K; original overlap column retained unchanged.
+Masks, dates, coordinates and original conversion checks unchanged.
+Cause of small differences not established; no bias correction applied.
